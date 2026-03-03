@@ -10,7 +10,7 @@ document.addEventListener("DOMContentLoaded", () => {
   };
 
   const loadPokemons = async () => {
-    for (let i = 1; i <= 12; i++) {
+    for (let i = 1; i <= 30; i++) {
       const pokemon = await fetchPokemon(i);
 
       const li = document.createElement("li");
